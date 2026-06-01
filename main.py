@@ -63,7 +63,7 @@ from telegram.ext import (
 #  ⚙️  КОНФИГУРАЦИЯ БОТА
 # ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-BOT_TOKEN = "ВСТАВЬ_СВОЙ_ТОКЕН_СЮДА"   # ← Получить у @BotFather
+BOT_TOKEN = "8873462876:AAH_zWuWLSKOZrtcKm2OwGuduf0GMUmnFVg"   # ← Получить у @BotFather
 ADMIN_IDS = [123456789]                  # ← Telegram ID администраторов
 DATABASE_PATH = "tatsu_bot.db"
 
