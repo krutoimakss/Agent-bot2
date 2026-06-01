@@ -1,1 +1,1 @@
-worker: python tatsu_bot.py
+worker: python main.py
